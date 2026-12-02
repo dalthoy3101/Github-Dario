@@ -1,0 +1,131 @@
+
+/* ESTILO GENERAL DE LA PÁGINA */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #52c4d8;
+}
+
+/* CABECERA FIJA */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    background-color: #b15f5f;
+    color: white;
+    text-align: center;
+    z-index: 10;
+}
+
+/* MENÚ LATERAL IZQUIERDO */
+nav {
+    position: fixed;
+    left: 0;
+    top: 100px;
+    width: 160px;
+    padding: 15px;
+}
+
+/* ENLACES DEL MENÚ */
+nav a {
+    display: block;
+    padding: 10px;
+    color: #333;
+    text-decoration: none;
+    border-bottom: 1px solid #cccccc;
+}
+
+/* EFECTO HOVER */
+nav a:hover {
+    background-color: #444444;
+    color: white;
+}
+
+/* TRES CAJAS HORIZONTALES */
+main {
+    display: flex;
+    gap: 12px;
+    margin-left: 200px;
+    margin-top: 110px;
+    margin-right: 20px;
+    margin-bottom: 90px;
+}
+
+/* ESTILO DE CADA CAJA */
+.caja {
+    flex: 1;
+    min-width: 0;
+    border: 2px solid #444444;
+    background-color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+/* TÍTULOS */
+.caja h2 {
+    background-color: #444444;
+    color: white;
+    padding: 10px;
+    font-size: 17px;
+}
+
+/* IMAGEN CENTRAL */
+.caja img {
+    width: 100%;
+    max-width: 250px;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* TABLA */
+.caja table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.caja th,
+.caja td {
+    border: 1px solid #555555;
+    padding: 7px 3px;
+    font-size: 12px;
+}
+
+/* ENCABEZADOS DE LA TABLA */
+.caja th {
+    background-color: #555555;
+    color: white;
+}
+
+/* PRIMERA COLUMNA DESTACADA */
+.caja td:first-child {
+    background-color: #cccccc;
+    font-weight: bold;
+}
+
+/* ÚLTIMA FILA COMBINADA */
+.caja tr:last-child td {
+    background-color: #777777;
+    color: white;
+    text-align: center;
+}
+
+/* PIE DE CADA CAJA */
+.pie-caja {
+    background-color: #cccccc;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+/* PIE FIJO CON DEGRADADO */
+.pie-fijo {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    background: linear-gradient(to right, #542078, #16A6A1);    color: white;
+    text-align: center;
+    z-index: 10;
+}
